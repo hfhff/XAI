@@ -1,0 +1,9 @@
+feature,mean_abs_shap
+numeric__Tool wear [min],0.7634213898214102
+numeric__Rotational speed [rpm],0.7150308000774249
+numeric__Torque [Nm],0.6125329528932177
+numeric__Process temperature [K],0.5490150455307968
+numeric__Air temperature [K],0.5021314011310133
+categorical__Type_L,0.07982989717748948
+categorical__Type_M,0.06523635571421965
+categorical__Type_H,0.04632988740730016
